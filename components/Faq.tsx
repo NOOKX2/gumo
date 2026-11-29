@@ -8,7 +8,10 @@ export function Faq() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="faqs" className="scroll-mt-24 px-5 py-24 md:px-8 md:py-32">
+    <section
+      id="faqs"
+      className="scroll-mt-24 bg-atmosphere px-5 py-24 md:px-8 md:py-32"
+    >
       <div className="mx-auto max-w-3xl">
         <Reveal>
           <p className="font-display text-sm tracking-[0.22em] text-accent uppercase">

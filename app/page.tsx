@@ -212,7 +212,7 @@ export default function Home() {
           className="scroll-mt-24 bg-cream-mist px-5 py-24 md:px-8 md:py-32"
         >
           <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2 md:gap-16">
-            <Reveal>
+            <Reveal className="hidden md:block">
               <ProductVisual compact className="min-h-[420px]" />
             </Reveal>
 
@@ -423,64 +423,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 09 — Taste & Nutrition */}
-        <section className="bg-atmosphere px-5 py-24 md:px-8 md:py-32">
-          <div className="mx-auto grid max-w-6xl items-start gap-12 md:grid-cols-2 md:gap-16">
-            <Reveal>
-              <p className="font-display text-sm tracking-[0.22em] text-accent uppercase">
-                Good Taste. Simple Routine.
-              </p>
-              <h2 className="font-display mt-4 text-4xl leading-tight font-semibold text-accent-deep md:text-5xl">
-                More than a gummy.
-              </h2>
-              <p className="font-thai mt-5 text-lg text-accent">
-                หอมองุ่นมัสแคท อร่อย ไม่เหม็นเขียว
-              </p>
-              <p className="font-thai mt-5 max-w-lg text-base leading-relaxed text-muted">
-                เพราะเราเชื่อว่าการดูแลตัวเองควรเป็นสิ่งที่คุณมีความสุขกับมัน
-                ไม่ใช่สิ่งที่ต้องฝืนทำในแต่ละวัน
-              </p>
-            </Reveal>
-
-            <Reveal delay={100}>
-              <div className="border border-line bg-cream-mist/80 p-8 md:p-10">
-                <p className="font-display text-xs tracking-[0.2em] text-accent uppercase">
-                  Nutrition Facts · Per Sachet
-                </p>
-                <div className="mt-8 grid grid-cols-2 gap-8">
-                  {[
-                    { value: "25kcal", label: "Energy" },
-                    { value: "0g", label: "Sugar" },
-                    { value: "0g", label: "Fat" },
-                    { value: "0mg", label: "Sodium" },
-                  ].map((item) => (
-                    <div key={item.label}>
-                      <p className="font-display text-3xl font-bold text-accent-deep">
-                        {item.value}
-                      </p>
-                      <p className="mt-1 text-sm tracking-wide text-muted uppercase">
-                        {item.label}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-                <div className="mt-8 border-t border-line pt-6">
-                  <p className="font-display text-sm text-accent-deep">
-                    Shine Muscat Flavor · Plant-based Pectin
-                  </p>
-                  <p className="font-thai mt-2 text-sm text-muted">
-                    Net Weight 14 g / 4 Gummies
-                  </p>
-                </div>
-              </div>
-            </Reveal>
-          </div>
-        </section>
-
-        {/* 10 — Standards */}
+        {/* 09 — Standards */}
         <section
           id="standards"
-          className="scroll-mt-24 bg-cream-mist px-5 py-24 md:px-8 md:py-32"
+          className="scroll-mt-24 bg-atmosphere px-5 py-24 md:px-8 md:py-32"
         >
           <div className="mx-auto max-w-6xl">
             <Reveal>
@@ -551,7 +497,7 @@ export default function Home() {
         </section>
 
         {/* 11 — Story */}
-        <section className="bg-atmosphere px-5 py-24 md:px-8 md:py-32">
+        <section className="bg-cream-mist px-5 py-24 md:px-8 md:py-32">
           <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
             <Reveal>
               <div className="relative flex min-h-[360px] items-center justify-center overflow-hidden bg-soft-panel md:min-h-[480px]">
