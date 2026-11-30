@@ -10,7 +10,7 @@ export function Faq() {
   return (
     <section
       id="faqs"
-      className="scroll-mt-24 bg-atmosphere px-5 py-24 md:px-8 md:py-32"
+      className="scroll-mt-24 bg-cream-mist px-5 py-24 md:px-8 md:py-32"
     >
       <div className="mx-auto max-w-3xl">
         <Reveal>

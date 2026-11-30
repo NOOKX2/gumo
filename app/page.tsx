@@ -496,69 +496,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 11 — Story */}
-        <section className="bg-cream-mist px-5 py-24 md:px-8 md:py-32">
-          <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
-            <Reveal>
-              <div className="relative flex min-h-[360px] items-center justify-center overflow-hidden bg-soft-panel md:min-h-[480px]">
-                <div className="absolute inset-0 bg-leaf-grid opacity-30" />
-                <div className="relative h-40 w-40 md:h-52 md:w-52">
-                  <Image
-                    src={BRAND.markGreen}
-                    alt="GUMO bear mark"
-                    fill
-                    className="object-contain"
-                    sizes="208px"
-                  />
-                </div>
-                <div className="absolute right-6 bottom-6 left-6">
-                  <p className="font-display text-sm tracking-[0.2em] text-accent-deep uppercase">
-                    The GUMO Team
-                  </p>
-                  <p className="font-thai mt-2 text-sm text-muted">
-                    เพิ่มภาพผู้ก่อตั้งหรือทีมจริงในส่วนนี้
-                  </p>
-                </div>
-              </div>
-            </Reveal>
-
-            <Reveal delay={100}>
-              <p className="font-display text-sm tracking-[0.22em] text-accent uppercase">
-                The Story Behind GUMO
-              </p>
-              <h2 className="font-display mt-4 text-4xl leading-tight font-semibold text-accent-deep md:text-5xl">
-                Built with purpose.
-              </h2>
-              <p className="font-thai mt-6 text-lg leading-relaxed text-muted">
-                GUMO เริ่มต้นจากคำถามง่ายๆ ว่า
-              </p>
-              <p className="font-display mt-3 text-2xl text-accent-deep">
-                ทำไมการดูแลตัวเองถึงต้องเป็นเรื่องยาก?
-              </p>
-              <p className="font-thai mt-6 text-base leading-relaxed text-muted">
-                เราเข้าใจดีว่าในชีวิตจริง ไม่ใช่ทุกคนที่จะมีเวลาจัดเตรียมอาหาร
-                เลือกรับประทานอาหารได้ครบถ้วน
-                หรือมีเวลาสำหรับการดูแลตัวเองอย่างที่ตั้งใจ
-              </p>
-              <p className="font-thai mt-4 text-base leading-relaxed text-muted">
-                เราจึงอยากสร้างผลิตภัณฑ์ที่ไม่ได้ขอให้คุณเปลี่ยนไลฟ์สไตล์ทั้งหมด
-                แต่สามารถเข้ามาเป็นส่วนหนึ่งของชีวิตที่คุณเป็นอยู่แล้ว
-              </p>
-              <p className="font-thai mt-4 text-base leading-relaxed text-muted">
-                GUMO ไม่ได้ต้องการเปลี่ยนชีวิตคุณในวันเดียว
-                แต่เราอยากเป็นจุดเริ่มต้นเล็กๆ
-                ของนิสัยการดูแลตัวเองที่ดีขึ้นในทุกวัน
-              </p>
-              <p className="font-display mt-8 text-xl text-accent">
-                Small habits. Better days.
-              </p>
-              <p className="font-display mt-3 text-sm tracking-wide text-muted">
-                — The GUMO Team
-              </p>
-            </Reveal>
-          </div>
-        </section>
-
         {/* 12 — FAQs */}
         <Faq />
 
