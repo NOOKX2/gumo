@@ -1,5 +1,7 @@
+import Image from "next/image";
 import { ProductVisual } from "@/components/ProductVisual";
 import { Reveal } from "@/components/Reveal";
+import { BRAND } from "@/lib/brand";
 import { PRODUCT_POINTS, TIKTOK_SHOP_URL } from "@/lib/site";
 
 export function Product() {
@@ -32,7 +34,7 @@ export function Product() {
             ไม่ว่าคุณจะอยู่ที่ไหน
           </p>
 
-          <ul className="mt-8 space-y-3">
+          <ul className="mt-8 space-y-3 pr-[38%] md:pr-0">
             {PRODUCT_POINTS.map((point) => (
               <li
                 key={point}
@@ -44,15 +46,37 @@ export function Product() {
             ))}
           </ul>
 
-          <a
-            href={TIKTOK_SHOP_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-10 inline-flex items-center gap-2 bg-accent-deep px-6 py-3.5 text-sm tracking-wide text-cream-mist transition-colors hover:bg-accent"
-          >
-            Shop on TikTok
-            <span aria-hidden>↗</span>
-          </a>
+          <div className="relative mt-10">
+            <a
+              href={TIKTOK_SHOP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-accent-deep px-6 py-3.5 text-sm tracking-wide text-cream-mist transition-colors hover:bg-accent"
+            >
+              Shop on TikTok
+              <span aria-hidden>↗</span>
+            </a>
+
+            {/*
+              Mobile pouch keeps the same width. PNG has ~13% transparent
+              padding under the pouch, so translateY lines the visual base
+              up with the button bottom.
+            */}
+            <div
+              className="pointer-events-none absolute right-0 bottom-0 w-[36%] max-w-[150px] md:hidden"
+              aria-hidden
+              style={{ translate: "0 13%" }}
+            >
+              <Image
+                src={BRAND.pouch}
+                alt=""
+                width={150}
+                height={150}
+                unoptimized
+                className="block h-auto w-full drop-shadow-[0_20px_36px_rgba(37,60,31,0.2)]"
+              />
+            </div>
+          </div>
         </Reveal>
       </div>
     </section>

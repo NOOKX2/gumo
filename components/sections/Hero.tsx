@@ -55,11 +55,6 @@ export function Hero() {
             </a>
           </div>
         </div>
-
-        {/* Mobile product — normal image below copy */}
-        <div className="animate-rise-delay-3 mt-10 md:hidden">
-          <ProductVisual compact className="min-h-[420px] rounded-none" />
-        </div>
       </div>
     </section>
   );
