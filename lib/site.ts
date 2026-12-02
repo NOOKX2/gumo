@@ -28,24 +28,6 @@ export const HIGHLIGHTS = [
 
 export const AUDIENCES = [
   {
-    title: "The Busy Ones",
-    description:
-      "สำหรับคนที่มีชีวิตเร่งรีบ ทำงานหนัก และมีเวลาจำกัดในการดูแลตัวเอง",
-    tone: "จากออฟฟิศสู่ทุกวัน",
-  },
-  {
-    title: "The Picky Eaters",
-    description:
-      "สำหรับคนที่ไม่ชอบกินผัก หรือรู้ตัวว่ากินผักผลไม้ไม่เพียงพอในแต่ละวัน",
-    tone: "อร่อย ไม่ฝืน",
-  },
-  {
-    title: "The On-the-Go Ones",
-    description:
-      "สำหรับคนที่เดินทางบ่อย ใช้ชีวิตนอกบ้าน และต้องการความสะดวกในทุกวัน",
-    tone: "พกง่าย ไปได้ทุกที่",
-  },
-  {
     title: "The Wellness Seekers",
     description:
       "สำหรับคนที่ใส่ใจสุขภาพ และอยากสร้างนิสัยการดูแลตัวเองอย่างสม่ำเสมอ",

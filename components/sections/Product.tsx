@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { CartIcon } from "@/components/CartIcon";
 import { ProductVisual } from "@/components/ProductVisual";
 import { Reveal } from "@/components/Reveal";
 import { BRAND } from "@/lib/brand";
@@ -51,9 +52,10 @@ export function Product() {
               href={TIKTOK_SHOP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-accent-deep px-6 py-3.5 text-sm tracking-wide text-cream-mist transition-colors hover:bg-accent"
+              className="inline-flex items-center gap-2 rounded-xl bg-accent-deep px-6 py-3.5 text-sm tracking-wide text-cream-mist transition-colors hover:bg-accent"
             >
-              Shop on TikTok
+              <CartIcon />
+              Shop Now
               <span aria-hidden>↗</span>
             </a>
 

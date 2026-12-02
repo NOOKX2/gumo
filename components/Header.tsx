@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { CartIcon } from "@/components/CartIcon";
 import { Logo } from "@/components/Logo";
 import { NAV_LINKS, TIKTOK_SHOP_URL } from "@/lib/site";
 
@@ -105,8 +106,9 @@ export function Header() {
             href={TIKTOK_SHOP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-1.5 border border-accent-deep bg-accent-deep px-4 py-2 text-sm text-cream-mist transition-colors hover:bg-accent sm:inline-flex"
+            className="hidden items-center gap-1.5 rounded-lg border border-accent-deep bg-accent-deep px-4 py-2 text-sm text-cream-mist transition-colors hover:bg-accent sm:inline-flex"
           >
+            <CartIcon className="h-3.5 w-3.5" />
             Shop Now
             <span aria-hidden>↗</span>
           </a>
@@ -158,9 +160,10 @@ export function Header() {
               href={TIKTOK_SHOP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center justify-center gap-1.5 bg-accent-deep px-4 py-3 text-sm text-cream-mist"
+              className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-accent-deep px-4 py-3 text-sm text-cream-mist"
               onClick={() => setOpen(false)}
             >
+              <CartIcon />
               Shop Now
               <span aria-hidden>↗</span>
             </a>

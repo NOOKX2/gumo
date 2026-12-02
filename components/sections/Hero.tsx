@@ -1,3 +1,4 @@
+import { CartIcon } from "@/components/CartIcon";
 import { Logo } from "@/components/Logo";
 import { ProductVisual } from "@/components/ProductVisual";
 import { TIKTOK_SHOP_URL } from "@/lib/site";
@@ -42,14 +43,15 @@ export function Hero() {
               href={TIKTOK_SHOP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-accent-deep px-6 py-3.5 text-sm tracking-wide text-cream-mist transition-colors hover:bg-accent"
+              className="inline-flex items-center gap-2 rounded-xl bg-accent-deep px-6 py-3.5 text-sm tracking-wide text-cream-mist transition-colors hover:bg-accent"
             >
+              <CartIcon />
               Shop Now
               <span aria-hidden>↗</span>
             </a>
             <a
               href="#product"
-              className="inline-flex items-center gap-2 border border-accent-deep/25 bg-cream-mist/70 px-6 py-3.5 text-sm tracking-wide text-accent-deep transition-colors hover:border-accent-deep hover:bg-cream-mist"
+              className="inline-flex items-center gap-2 rounded-xl border border-accent-deep/25 bg-cream-mist/70 px-6 py-3.5 text-sm tracking-wide text-accent-deep transition-colors hover:border-accent-deep hover:bg-cream-mist"
             >
               Discover GUMO
             </a>

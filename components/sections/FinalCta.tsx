@@ -1,3 +1,4 @@
+import { CartIcon } from "@/components/CartIcon";
 import { Logo } from "@/components/Logo";
 import { Reveal } from "@/components/Reveal";
 import { TIKTOK_SHOP_URL } from "@/lib/site";
@@ -25,9 +26,10 @@ export function FinalCta() {
             href={TIKTOK_SHOP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-10 inline-flex items-center gap-2 bg-cream-mist px-7 py-3.5 text-sm tracking-wide text-accent-deep transition-colors hover:bg-highlight"
+            className="mt-10 inline-flex items-center gap-2 rounded-xl bg-cream-mist px-7 py-3.5 text-sm tracking-wide text-accent-deep transition-colors hover:bg-highlight"
           >
-            Shop on TikTok
+            <CartIcon />
+            Shop Now
             <span aria-hidden>↗</span>
           </a>
           <p className="font-display mt-10 text-lg tracking-[0.12em]">
