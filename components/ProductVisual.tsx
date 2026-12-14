@@ -33,7 +33,6 @@ export function ProductVisual({
               src={BRAND.pouch}
               alt={compact ? "GUMO Daily pouch" : ""}
               fill
-              priority
               unoptimized
               className="object-contain drop-shadow-[0_28px_48px_rgba(37,60,31,0.22)]"
               sizes="(max-width: 768px) 290px, 500px"
