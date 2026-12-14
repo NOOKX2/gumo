@@ -9,4 +9,5 @@ export const BRAND = {
   markCreamSvg: "/brand/logo-mark-cream.svg",
   sachet: "/brand/product-sachet-v2.png",
   pouch: "/brand/product-pouch-v2.png",
+  pouchModel: "/brand/gumo.glb?v=cleanEdge1",
 } as const;

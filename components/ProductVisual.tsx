@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { PouchViewer } from "@/components/PouchViewer";
 import { BRAND } from "@/lib/brand";
 
 export function ProductVisual({
@@ -27,15 +28,17 @@ export function ProductVisual({
               : "h-[540px] w-[360px] sm:h-[600px] sm:w-[400px] md:h-[680px] md:w-[450px] lg:h-[760px] lg:w-[500px]"
           }`}
         >
-          <Image
-            src={BRAND.pouch}
-            alt={compact ? "GUMO Daily pouch" : ""}
-            fill
-            priority
-            unoptimized
-            className="object-contain drop-shadow-[0_28px_48px_rgba(37,60,31,0.22)]"
-            sizes="(max-width: 768px) 290px, 500px"
-          />
+          <PouchViewer>
+            <Image
+              src={BRAND.pouch}
+              alt={compact ? "GUMO Daily pouch" : ""}
+              fill
+              priority
+              unoptimized
+              className="object-contain drop-shadow-[0_28px_48px_rgba(37,60,31,0.22)]"
+              sizes="(max-width: 768px) 290px, 500px"
+            />
+          </PouchViewer>
         </div>
       </div>
     </div>

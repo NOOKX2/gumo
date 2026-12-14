@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { CartIcon } from "@/components/CartIcon";
+import { PouchViewer } from "@/components/PouchViewer";
 import { ProductVisual } from "@/components/ProductVisual";
 import { Reveal } from "@/components/Reveal";
 import { BRAND } from "@/lib/brand";
@@ -26,14 +27,6 @@ export function Product() {
           <p className="font-display mt-3 text-xl text-accent">
             Your daily greens, simplified.
           </p>
-          <p className="font-thai mt-6 text-base leading-relaxed text-muted">
-            กัมมี่ผักผลไม้รวม 12 ชนิด 5 สี พร้อมพรีไบโอติกจากรากชิโครี
-            ในรสชาติองุ่นมัสแคท หอม อร่อย ไม่เหม็นเขียว
-          </p>
-          <p className="font-thai mt-4 text-base leading-relaxed text-muted">
-            ออกแบบมาในรูปแบบซองพกพา เพื่อให้การดูแลตัวเองเป็นเรื่องง่าย
-            ไม่ว่าคุณจะอยู่ที่ไหน
-          </p>
 
           <ul className="mt-8 space-y-3 pr-[38%] md:pr-0">
             {PRODUCT_POINTS.map((point) => (
@@ -48,16 +41,6 @@ export function Product() {
           </ul>
 
           <div className="relative mt-10">
-            <a
-              href={TIKTOK_SHOP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-accent-deep px-6 py-3.5 text-sm tracking-wide text-cream-mist transition-colors hover:bg-accent"
-            >
-              <CartIcon />
-              Shop Now
-              <span aria-hidden>↗</span>
-            </a>
 
             {/*
               Mobile pouch keeps the same width. PNG has ~13% transparent
@@ -65,18 +48,19 @@ export function Product() {
               up with the button bottom.
             */}
             <div
-              className="pointer-events-none absolute right-0 bottom-0 w-[36%] max-w-[150px] md:hidden"
+              className="absolute right-0 bottom-0 aspect-square w-[36%] max-w-[150px] md:hidden"
               aria-hidden
               style={{ translate: "0 13%" }}
             >
-              <Image
-                src={BRAND.pouch}
-                alt=""
-                width={150}
-                height={150}
-                unoptimized
-                className="block h-auto w-full drop-shadow-[0_20px_36px_rgba(37,60,31,0.2)]"
-              />
+              <PouchViewer>
+                <Image
+                  src={BRAND.pouch}
+                  alt=""
+                  fill
+                  unoptimized
+                  className="block object-contain drop-shadow-[0_20px_36px_rgba(37,60,31,0.2)]"
+                />
+              </PouchViewer>
             </div>
           </div>
         </Reveal>

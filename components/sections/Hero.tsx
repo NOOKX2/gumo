@@ -15,8 +15,8 @@ export function Hero() {
       </div>
       <div className="pointer-events-none absolute inset-y-0 left-0 hidden w-[50%] bg-gradient-to-r from-cream-mist via-cream-mist/75 to-transparent md:block" />
 
-      <div className="relative mx-auto flex max-w-6xl flex-col px-5 pt-24 pb-12 md:min-h-[100svh] md:justify-center md:px-8 md:pt-32 md:pb-20">
-        <div className="max-w-xl">
+      <div className="pointer-events-none relative mx-auto flex max-w-6xl flex-col px-5 pt-24 pb-12 md:min-h-[100svh] md:justify-center md:px-8 md:pt-32 md:pb-20">
+        <div className="pointer-events-auto max-w-xl">
           <div className="animate-rise relative h-12 w-[200px] sm:h-14 sm:w-[240px] md:h-20 md:w-[320px]">
             <Logo variant="wordmark" priority />
           </div>
